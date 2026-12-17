@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-063058-B1E0-GodsilMcKayLatinRectangleAsymptoticInOriginalRange",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c1c5d89ee792ca1c2b6e223c0f226d3eaf9881c4ca2d0daba5b9b728b6b15132",
+      "source": {
+        "revision": "1c5cc7f461c471e8fbc4d956c25d022bc5e40f02",
+        "path": "README.md",
+        "sha256": "83b7dedceeb18ba1ed3604e0d3f417fd74c822dd44b10de393135df13cab901d",
+        "authors": [
+          "C. D. Godsil",
+          "Brendan D. McKay"
+        ],
+        "locator": "Printed page 20, Theorem 1.1 and equation (3), including the falling-factorial definition immediately below. The matrices are defined on printed page 19.",
+        "prior_credit": "C. D. Godsil and Brendan D. McKay proved Theorem 1.1 by deducing it from Theorem 6.5 in their 1990 paper. Eric Li later proved the same multiplicative estimate throughout the sublinear range."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $L(k,n)$ count the labelled $k\\times n$ Latin rectangles on $n$ symbols. For every sequence $k\\colon\\mathbb{N}\\to\\mathbb{N}$ with $k(n)=o(n^{6/7})$, write $k=k(n)$. As $n\\to\\infty$,\n\n$$\nL(k,n)\\sim (n!)^k\n\\left(\\frac{[n;k]}{n^k}\\right)^n\n\\left(1-\\frac{k}{n}\\right)^{-n/2}\\exp\\!\\left(-\\frac{k}{2}\\right).\n$$\n\nHere $\\sim$ means that the quotient of the left-hand side by the right-hand side tends to $1$.",
+          "title": "Godsil–McKay asymptotic count of Latin rectangles in the original theorem’s range",
+          "value": "Formalizing this theorem records the original range in which Godsil and McKay proved a multiplicative estimate for labelled Latin rectangles with a growing number of rows."
+        },
+        "zh": {
+          "statement": "令 $L(k,n)$ 表示使用 $n$ 种符号的有标号 $k\\times n$ 拉丁矩形数目。对任意满足 $k(n)=o(n^{6/7})$ 的序列 $k\\colon\\mathbb{N}\\to\\mathbb{N}$，记 $k=k(n)$。当 $n\\to\\infty$ 时，有\n\n$$\nL(k,n)\\sim (n!)^k\n\\left(\\frac{[n;k]}{n^k}\\right)^n\n\\left(1-\\frac{k}{n}\\right)^{-n/2}\\exp\\!\\left(-\\frac{k}{2}\\right).\n$$\n\n这里 $\\sim$ 表示左式除以右式所得的比值趋于 $1$。",
+          "title": "Godsil 与 McKay 原定理范围内的拉丁矩形计数渐近式",
+          "value": "形式化该定理可以精确记录 Godsil 与 McKay 的原始证明范围，以及行数随列数变化时有标号拉丁矩形计数的乘法渐近式。"
+        }
+      }
+    }
+  }
 }
